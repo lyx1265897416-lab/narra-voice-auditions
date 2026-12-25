@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小说改编广播剧的手法 → 编剧规则与评分表（12-25）</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#141214;color:#e9e4dc;font:15px/1.7 -apple-system,"PingFang SC","Hiragino Sans GB",sans-serif}
+main{max-width:1120px;margin:0 auto;padding:20px 18px 120px}
+h1{font-size:24px;margin:10px 0 4px}
+h2{font-size:20px;color:#e6c88f;border-bottom:1px solid #3a332b;padding-bottom:6px;margin-top:40px;scroll-margin-top:56px}
+h3{font-size:16px;color:#f0dcb4;margin:22px 0 8px}
+p{margin:8px 0}
+a{color:#e6c88f}
+.sub{color:#9b9187;font-size:13px}
+#nav{position:sticky;top:0;z-index:5;background:#141214f2;border-bottom:1px solid #3a332b;padding:8px 18px;display:flex;flex-wrap:wrap;gap:6px}
+#nav a{color:#d8cfc2;text-decoration:none;border:1px solid #3a332b;border-radius:14px;padding:2px 11px;font-size:13px}
+#nav a:hover{background:#2a2527}
+.lead{background:#1f1b1d;border:1px solid #5a4b37;border-radius:10px;padding:12px 18px;margin:14px 0}
+.lead ol{margin:6px 0;padding-left:22px}.lead li{margin:5px 0}
+b,strong{color:#fff3da}
+.hi{color:#f0b26b;font-weight:600}.ok{color:#8fc48a;font-weight:600}.bad{color:#e57f6f;font-weight:600}.mid{color:#d9c36a;font-weight:600}
+table{border-collapse:collapse;width:100%;margin:10px 0 16px;font-size:14px}
+th,td{border:1px solid #3a332b;padding:7px 9px;vertical-align:top;text-align:left}
+th{background:#231f21;color:#e6c88f;font-weight:600}
+tr:nth-child(even) td{background:#181517}
+td.c,th.c{text-align:center;white-space:nowrap}
+.tag{display:inline-block;border-radius:10px;padding:0 8px;font-size:12px;margin-right:4px;white-space:nowrap}
+.t1{background:#3b2a4a;color:#e3c8ff}.t2{background:#203a3a;color:#a7e6e0}.t3{background:#3d3220;color:#ffd99a}.t4{background:#2a3a22;color:#c6eba8}.t5{background:#43262a;color:#ffb5b5}.t6{background:#22304a;color:#b8cfff}.t7{background:#3a3a24;color:#f0ec9c}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.pair>div{border:1px solid #3a332b;border-radius:10px;padding:10px 13px;background:#181517}
+.pair .before{border-color:#5b3a35}.pair .after{border-color:#3b5a37}
+.pair .lab{font-size:12px;color:#9b9187;margin-bottom:4px}
+.pair .before .lab{color:#e57f6f}.pair .after .lab{color:#8fc48a}
+.why{grid-column:1 / -1;font-size:13px;color:#c9bfb2;border:none!important;background:none!important;padding:0 4px!important;margin-top:-4px}
+.ln{display:block;margin:2px 0}.who{color:#e6c88f;font-weight:600;margin-right:4px}.narr{color:#a49a8f}.sfx{color:#8fb7d9}.gap{color:#c39ad9}
+.tabs{display:flex;gap:6px;margin:10px 0 0}
+.tabs button{background:#231f21;color:#d8cfc2;border:1px solid #3a332b;border-bottom:none;border-radius:8px 8px 0 0;padding:5px 14px;font-size:14px;cursor:pointer}
+.tabs button.on{background:#2e2722;color:#fff3da;border-color:#5a4b37}
+.pane{display:none;border:1px solid #5a4b37;border-radius:0 10px 10px 10px;padding:6px 16px 12px;background:#1c1819}
+.pane.on{display:block}
+.pane ol{padding-left:24px}.pane li{margin:6px 0}
+.pane h4{margin:14px 0 4px;color:#e6c88f;font-size:15px}
+code{background:#2a2527;border-radius:4px;padding:0 5px;font-size:13px;color:#f3d9a6}
+.score{font-size:28px;font-weight:700;color:#d9c36a}
+.bar{display:inline-block;height:10px;border-radius:5px;background:#c9a96b;vertical-align:middle;margin-right:6px}
+.note{color:#c9bfb2;font-size:13px}
+@media (max-width:760px){.pair{grid-template-columns:1fr}.why{grid-column:auto}table{font-size:13px}th,td{padding:5px 6px}}
+</style>
+</head>
+<body>
+<nav id="nav">
+<a href="#c0">结论</a><a href="#c1">现状数字</a><a href="#c2">成熟作品手法</a><a href="#c3">对照示例</a><a href="#c4">A 编剧规则</a><a href="#c5">冲突清单</a><a href="#c6">B 评分表</a><a href="#c7">示例打分</a><a href="#c8">C 日乙念白</a><a href="#c9">下一步</a>
+</nav>
+<main>
+<h1>小说改编广播剧的手法 → 我们的编剧规则与评分表</h1>
+<p class="sub">12-25 · 只做调研和文档，没改代码和配置 · 作品和来源都用泛称，详单留在本地</p>
+
+<h2 id="c0">结论</h2>
+<div class="lead">
+<ol>
+<li><b>旁白多不是因为“少写了台词”，而是规则让旁白去干了三件本该别人干的事：</b>转述她的话（现行规则写明“由旁白转述”）、念她的心理、念本可以直接放出来的声音。成熟作品把这三件事分别交给<b>对方接话</b>、<b>声音表演和音效</b>、<b>对方点破</b>。</li>
+<li><b>成熟作品的旁白只管三件事：</b>场头落位、看不见又听不出的动作、换场和跳时。场中间基本不出旁白，<b>绝不念“他说”和配音已经演出来的情绪</b>。建议我们把旁白压到<b>字数的 30% 以内</b>，目标 20–25%。</li>
+<li><b>“你”不配音时最好用的三招：</b>对方复述关键词反问（“凭什么？”）、对方点破你的反应（“你抖了一下”）、留一拍空让你“说”再接话。我们第 1 集里已经有这样的好句子，只是没写成规则。</li>
+<li><b>音效从“点缀”改成“叙事”：</b>每场至少 1 个让人听出发生了什么的音效，一集 6–10 个；有了音效的那句不再用旁白描述同一个声音。现行“每集 3–5 个”偏少。</li>
+<li><b>现行规则自相矛盾</b>：表演规则写旁白 ≤1/3，听众定向规则写 ≤1/2，编剧总则写“旁白和台词交替”。按句数算还会低估：示例那集旁白句数 39%，<b>字数 57%</b>。规则和评分都应按字数算。</li>
+</ol>
+</div>
+
+<h2 id="c1">现状数字</h2>
+<table>
+<tr><th>范围</th><th>旁白占比</th><th>说明</th></tr>
+<tr><td>正式线上实时集</td><td class="c"><span class="bad">57%</span>（中文 51–61%）</td><td>听感像有声书，不像广播剧</td></tr>
+<tr><td>第 1 集（中文 25 部，按字数）</td><td class="c">中位 <span class="mid">~56%</span>，范围 27–84%</td><td>最低的两部 27%、32%，证明我们自己写得出低旁白的集</td></tr>
+<tr><td>第 1 集旁白超长句</td><td class="c">中位 <b>13 / 25</b> 句</td><td>现行要求一句 ≤20 字，<b>过半旁白没守住</b></td></tr>
+<tr><td>示例集（契约婚姻恋爱剧第 1 集）</td><td class="c">句数 39% / <span class="bad">字数 57%</span></td><td>22 句旁白里 21 句超过 20 字，4 个比喻</td></tr>
+</table>
+<p class="note">第 1 集数字是本机对线上成品逐句统计（去掉标点和表演标签数字数），只读，不花钱。</p>
+
+<h2 id="c2">成熟作品怎么做：七类手法</h2>
+<p class="sub">来源：英美广播剧编剧教程和制作人访谈、英国公共电台编剧访谈、中文长篇广播剧幕后报道、日文ボイスドラマ台本教程、播客剧场面调度文章。</p>
+
+<h3><span class="tag t1">心理活动</span>五种转法，按优先级用</h3>
+<table>
+<tr><th style="width:18%">转法</th><th>怎么做</th><th style="width:28%">适合什么时候</th></tr>
+<tr><td><b>① 对方点破 / 反问</b></td><td>在场的人说出他看到的你的反应：“你抖了一下。”“你在怕什么？”</td><td><span class="ok">恋爱戏首选</span>：一句话同时交代你的心理和他的在意</td></tr>
+<tr><td><b>② 身体反应 → 声音</b></td><td>呼吸、心跳近讲、手里东西掉了、椅子往后挪，再由对方注意到</td><td>紧张、心动、害怕；不需要任何旁白</td></tr>
+<tr><td><b>③ 潜台词</b></td><td>角色自己的心事不解释：说反话、半句改口“——”、停顿“……”、转移话题</td><td>男主克制、嘴硬；配音表演负责剩下的部分</td></tr>
+<tr><td><b>④ 自言自语 / 对第三人说</b></td><td>配角把想法说给宠物、电话那头、自己听；或者两个配角当着你的面议论你</td><td>需要交代别人怎么看你时</td></tr>
+<tr><td><b>⑤ 旁白一句</b></td><td>只写身体感觉，不写“你想 / 你觉得 / 你知道”</td><td>你独处、没有任何声音可用时；一场最多一次</td></tr>
+</table>
+<p class="note">证据：某中文科幻长篇广播剧把原著里主角“感到一股逼人的寒气”这句叙述，改成主角自己说出来、由配音演；英国公共电台的改编者从原著文字的线索推出“这个人怎么想、怎么绕着说”，再写成对白；1930 年代的广播评论甚至说处理独白最好的办法是不用。</p>
+
+<h3><span class="tag t2">环境 / 空间</span>先听见，再说话</h3>
+<table>
+<tr><th style="width:18%">手法</th><th>怎么做</th><th style="width:28%">注意</th></tr>
+<tr><td><b>声音落位</b></td><td>每场开头先铺环境底噪 + 一个认得出的声音事件（雨打玻璃、管风琴喘气），再进第一句台词</td><td>底噪要稀，太满会变成听不出的噪音</td></tr>
+<tr><td><b>台词顺带交代</b></td><td>角色在说事时带出地点和时间：“收桥钟，十分钟后升桥。”</td><td>不说“我们现在在……”这种说明句</td></tr>
+<tr><td><b>空间声学</b></td><td>大厅有回声、小石屋发闷、车里贴耳，换场就换声学</td><td>混音层面，编剧只要写清楚地点</td></tr>
+<tr><td><b>声音变化本身就是叙事</b></td><td>某科幻播客剧里，脚步声突然落在地板上，听众就知道失重结束了</td><td>可以省一整句旁白</td></tr>
+<tr><td><b>换场</b></td><td>环境声切换 + 音乐过渡 + 一句桥（台词或 ≤12 字旁白）</td><td>别用旁白描写新环境</td></tr>
+</table>
+
+<h3><span class="tag t3">叙事信息</span>背景、跳时、人物关系</h3>
+<ul>
+<li><b>背景在冲突里漏出来：</b>有人拿它施压、讨价还价、揭穿你。不写“如你所知”式台词，也不让旁白一口气念背景。</li>
+<li><b>让“不知道的人”来问：</b>新来的人、外人、你自己的疑问，借对方的回答把设定带出来。</li>
+<li><b>人物关系靠称呼和态度：</b>“夫人”“堂兄的律师”一出口，关系就清楚了。新人物第一次开口带名字 + 身份。</li>
+<li><b>跳时用台词里的时间词：</b>“三天了，你还在练她的签名？”比“三天后”更省也更有戏。</li>
+<li><b>先多写说明、后期删：</b>写的时候宁可说明多一点，配音完再删，删比补容易（播客剧编剧经验）。</li>
+</ul>
+
+<h3><span class="tag t4">旁白边界</span>三种旁白，只用两种</h3>
+<table>
+<tr><th style="width:22%">类型</th><th>做法</th><th style="width:18%">建议</th></tr>
+<tr><td>全知旁白</td><td>只在场头场尾出现：落位、交代谁在、过场</td><td class="c"><span class="ok">保留</span></td></tr>
+<tr><td>“什么都念”的旁白</td><td>念每个动作、念“他说”、念配音已经演出来的情绪，会和角色抢声音，严肃戏会变得好笑</td><td class="c"><span class="bad">禁止</span></td></tr>
+<tr><td>角色当旁白（第一人称）</td><td>旁白本身是一个有态度的角色，插多少都不出戏，适合跳场和桥接</td><td class="c"><span class="mid">可试</span>（某个角色的录音 / 日记 / 来电）</td></tr>
+</table>
+<ul>
+<li><b>占比：</b>公开资料没有统一数字；教程一致说“要有但要少”，完整卡司剧和“带旁白的戏剧化有声书”是两种格式。我们 11-18 的调研已定过旁白 ≤20% 的目标，这里建议<b>硬线 30%（按字数），目标 20–25%</b>。</li>
+<li><b>人称：</b>“你”为主角时旁白用第二人称，但只写<b>你的身体动作和感官</b>（“你接过笔”），不替你想、不替你说。第一人称旁白只用在“某个角色在讲”的框架里。</li>
+<li><b>不重复表演：</b>某国产电视剧的旁白因为和演员表演同步说同一件事被批评多余；同事反馈也指出“他的声音很平”这类句子在多部剧里反复出现。<b>能用表演标签表达的，旁白一律不写。</b></li>
+</ul>
+
+<h3><span class="tag t5">谁在说话</span>多人场让耳朵分得清</h3>
+<ul>
+<li><b>人数：</b>新手先写两人场；一场 ≤3–4 人开口，人多时台词带名字（英美教程一致）。我们现行 ≤3 人，保留。</li>
+<li><b>称呼：</b>三人场每 3 句里至少一句带称呼或名字。</li>
+<li><b>口头习惯：</b>每个角色一种句式或口头禅（短命令句 / 敬语 / 爱反问），写进人设，整集不变。英国编剧访谈特别提醒：角色都像作者本人说话，是分不清的主因。</li>
+<li><b>入场声：</b>新人物先有声音（脚步、敲门、别人叫他），再开口。播客剧还会用脚步的轻重、鞋子、身上带的东西区分人物。</li>
+<li><b>声线：</b>同场声线要拉开（我们 12-22 已有声线区分规则，照用）。</li>
+</ul>
+
+<h3><span class="tag t6">“你”不配音</span>让对方替你“说出来”</h3>
+<table>
+<tr><th style="width:20%">手法</th><th>怎么做</th><th style="width:30%">例子（示意）</th></tr>
+<tr><td><b>复述关键词反问</b></td><td>对方只重复你话里 2–6 个字，再回答</td><td>“凭什么？……她箱子里装了什么，我看过。”</td></tr>
+<tr><td><b>答案暴露问题</b></td><td>不复述，直接回答，听众从回答里听出你问了什么</td><td>“不疼。早就不疼了。”</td></tr>
+<tr><td><b>点破你的动作</b></td><td>你做了什么，由对方说出来或者对它反应</td><td>“握紧……对，就这样。”</td></tr>
+<tr><td><b>留白让你“说”</b></td><td>对方问完停一拍（1–1.5 秒），再接着回应“你的沉默”或“你点头”</td><td>“……不说话？那我当你答应了。”</td></tr>
+<tr><td><b>旁白只给动作</b></td><td>你说出口的话不由旁白转述；你的动作，只有对方看不见、也听不出时才用旁白一句</td><td>“你把戒指摘下来，放在桌上。”</td></tr>
+</table>
+<p class="note">游戏行业的提醒：有配音的分支剧里，沉默主角最容易变成“自己故事里的旁观者”。对方越是接你、点你、等你，你越像在场。</p>
+
+<h3><span class="tag t7">音效</span>密度和“带信息”的标准</h3>
+<ul>
+<li><b>密度：</b>老派美国广播约每半页剧本一个音效；我们 11-18 定的混音参数是每分钟 2–4 个点状音效。2.5–4 分钟一集 ≈ <b>6–10 个</b>。</li>
+<li><b>带信息的音效 = 听到它，就知道发生了什么或局面变了</b>：门被反锁、戒指掉在石地上、钟比平时早响、手机亮起消息。只是“氛围对”的声音（风、远处车流）不算。</li>
+<li><b>自明 vs 不自明：</b>敲门、电话铃自己就能听懂；闷响、碎裂声要紧跟一句台词或反应点明，否则就是噪音。</li>
+<li><b>有音效就不再描述：</b>“门关上了 {关门声}” → 只留关门声 + 角色反应。</li>
+<li><b>反应位：</b>关键音效后留 0.5–1 秒，下一句是角色对它的反应。沉默本身也可以是音效。</li>
+<li><b>少比多好：</b>英国编剧访谈里，新人初稿塞满音效，被制作人删掉后才好懂。只放读者读这段时会“听到”的声音。</li>
+</ul>
+
+<h2 id="c3">对照示例（左：原文 / 现在；右：广播剧 / 建议）</h2>
+<h3>成熟作品里的改法（转述）</h3>
+<div class="pair">
+<div class="before"><div class="lab">原著小说（某中文科幻长篇）</div>叙述句：主角“感到一股逼人的寒气”。</div>
+<div class="after"><div class="lab">广播剧</div>主角自己把这股冷说出来，配音演员用声音演“冷”，听感更立体。</div>
+<div class="why">心理 / 感受 → 角色自白。同一部剧在大场面里保留旁白，但放大音效辅助叙事。</div>
+</div>
+<div class="pair">
+<div class="before"><div class="lab">原著（某奇幻言情小说）</div>大段风暴、战斗描写。</div>
+<div class="after"><div class="lab">全卡司有声剧</div>不描述风暴，让听众直接听到；飞行戏叠多层音效反复调到“对”为止。</div>
+<div class="why">环境描写 → 音效。制作方的原则是“能做成声音的就不念”。</div>
+</div>
+<div class="pair">
+<div class="before"><div class="lab">文字写法</div>“他们来到海边。”</div>
+<div class="after"><div class="lab">广播剧教程的写法</div>角色喊出“大海！”，紧接着是涉水声。</div>
+<div class="why">地点 → 台词顺带交代 + 音效确认。</div>
+</div>
+<div class="pair">
+<div class="before"><div class="lab">文字写法</div>“重力恢复了。”</div>
+<div class="after"><div class="lab">某科幻播客剧</div>脚步声突然落到地板上。</div>
+<div class="why">状态变化 → 声音变化，一句旁白都不用。</div>
+</div>
+
+<h3>我们自己一集的改法（契约婚姻恋爱剧第 1 集，男主 / 管家）</h3>
+<div class="pair">
+<div class="before"><div class="lab">现在 · 旁白转述你的话</div>
+<span class="ln narr">旁白：姐姐的名字压在你舌头上，像一块石头。你还是说出了口：我愿意。</span>
+<span class="ln"><span class="who">管家</span>记下了。</span></div>
+<div class="after"><div class="lab">建议 · 对方复述</div>
+<span class="ln gap">（停两拍）</span>
+<span class="ln"><span class="who">管家</span>……夫人？</span>
+<span class="ln gap">（留白 1 秒）</span>
+<span class="ln"><span class="who">管家</span>“我愿意”。记下了。<span class="sfx">{笔尖沙沙}</span></span></div>
+<div class="why">犹豫交给停顿，你的话交给管家复述关键词；删掉一个比喻和一句 33 字的旁白。</div>
+</div>
+<div class="pair">
+<div class="before"><div class="lab">现在 · 旁白转述你的问题</div>
+<span class="ln narr">旁白：你问他：凭什么这么肯定？</span>
+<span class="ln"><span class="who">男主</span>她箱子里装了什么，我看过。……</span></div>
+<div class="after"><div class="lab">建议 · 复述反问</div>
+<span class="ln"><span class="who">男主</span>[laughs quietly] 凭什么？她箱子里装了什么，我看过。……</span></div>
+<div class="why">“凭什么”三个字同时交代了你的问题和他的态度。</div>
+</div>
+<div class="pair">
+<div class="before"><div class="lab">现在 · 旁白念心理</div>
+<span class="ln narr">旁白：你心跳得太响，他一定听见了。他没松开你的手。</span></div>
+<div class="after"><div class="lab">建议 · 声音 + 对方点破</div>
+<span class="ln sfx">{近讲心跳 1.5 秒}</span>
+<span class="ln"><span class="who">男主</span>[low] 别抖。我没松手。</span></div>
+<div class="why">身体反应 → 音效；“他听见了”交给他自己说出来。</div>
+</div>
+<div class="pair">
+<div class="before"><div class="lab">现在 · 旁白连念两句背景</div>
+<span class="ln narr">旁白：面纱、婚纱、名字，都是姐姐的。三天前，她跑了。</span>
+<span class="ln narr">旁白：你父亲欠这府里四千克朗。发抖的手，才是你自己的。</span></div>
+<div class="after"><div class="lab">建议 · 背景在施压里漏出来</div>
+<span class="ln"><span class="who">男主</span>[low] 四千克朗，换一个新娘。你父亲算得很清楚。</span>
+<span class="ln narr">旁白：面纱是姐姐的。三天前，她跑了。</span></div>
+<div class="why">债务由男主说出来就是一次施压；旁白只留最必要的一句。</div>
+</div>
+<div class="pair">
+<div class="before"><div class="lab">现在 · 旁白解释声音（34 字）</div>
+<span class="ln narr">旁白：门外响了三下钟，又低又哑，有裂纹。不是礼拜堂那口。你是调音的，这个你听得出。</span></div>
+<div class="after"><div class="lab">建议 · 声音先响，台词带信息</div>
+<span class="ln sfx">{裂了的低钟 × 3}</span>
+<span class="ln"><span class="who">管家</span>老爷，收桥钟。</span>
+<span class="ln narr">旁白：不是礼拜堂那口。你听得出。</span></div>
+<div class="why">让听众先自己听到“裂”，旁白缩到 10 字。</div>
+</div>
+<div class="pair">
+<div class="before"><div class="lab">现在 · 已经做对的（保留）</div>
+<span class="ln"><span class="who">男主</span>你抖了一下。</span>
+<span class="ln"><span class="who">男主</span>为了琴，不是为了誓词。有意思。</span></div>
+<div class="after"><div class="lab">为什么好</div>对方点破你的反应，顺带交代了你的身份（调音师）和他的注意力在你身上。<b>这就是规则想要的样子。</b></div>
+</div>
+<p class="note">只按上面 5 处改，这集旁白字数约从 57% 降到 46%；要到 30% 以内还需要按同样手法再改约 10 句。改写只是示意，没有重配。</p>
+
+<h2 id="c4">A · 编剧规则草案（可直接放进提示词）</h2>
+<p class="sub">每条短、可执行、可检查；编号方便评分和查规则。中文版给中文编剧，English 给英文编剧。</p>
+<div class="tabs"><button class="on" data-p="zh">中文</button><button data-p="en">English</button></div>
+<div class="pane on" id="p-zh">
+<h4>旁白（N）</h4>
+<ol>
+<li><b>N1</b> 旁白字数不超过本集的 30%；连着最多 2 句旁白就要有人开口或有声音。</li>
+<li><b>N2</b> 旁白只做三件事：场头落位（在哪、谁在，1 句）、看不见又听不出的动作、换场或跳时的桥。</li>
+<li><b>N3</b> 旁白不写情绪总结，不写配音能演出来的语气（“他声音很冷”“他笑了一下”改成表演标签）。</li>
+<li><b>N4</b> 旁白一句 ≤20 字，整集比喻 ≤1 处。</li>
+<li><b>N5</b> 旁白用“你”只写你的身体动作和感官，不写“你想 / 你觉得 / 你知道 / 你意识到”。</li>
+</ol>
+<h4>你的话和动作（H）</h4>
+<ol>
+<li><b>H1</b> 你说的话不由旁白转述（不写“你说 / 你问 / 你回答：……”），由在场角色接住：复述关键词反问、直接回答、或点破。</li>
+<li><b>H2</b> 复述只取 2–6 个字的关键词，不整句复述你的话。</li>
+<li><b>H3</b> 你的动作由对方的反应或音效带出；只有对方看不见、也听不出时才用旁白一句。</li>
+<li><b>H4</b> 每集至少 2 处留白：角色问完写“……”停一拍，再接着回应你的沉默或动作。</li>
+</ol>
+<h4>内心戏（I）</h4>
+<ol>
+<li><b>I1</b> 你的心理按顺序外化：对方点破或反问 → 身体反应写成音效再被注意到 → 最后才是旁白一句（只限你独处时）。</li>
+<li><b>I2</b> 角色自己的心事用潜台词：反话、半句改口“——”、停顿“……”，不用旁白解释“他其实在担心”。</li>
+<li><b>I3</b> 同一个情绪只表达一次：台词和标签已经演出来的，旁白不再说。</li>
+</ol>
+<h4>环境和信息（E / X）</h4>
+<ol>
+<li><b>E1</b> 每场先有声音落位（AMB + 一个认得出的声音事件），再说第一句；不写环境描写句。</li>
+<li><b>E2</b> 地点和时间由台词顺带交代（称呼、命令、抱怨），不由旁白念。</li>
+<li><b>E3</b> 换场 = 换环境声 + 一句桥（台词，或 ≤12 字旁白）；跳时写进台词里的时间词。</li>
+<li><b>X1</b> 背景设定只在冲突里漏出来（施压、讨价还价、揭穿），不写“如你所知”和旁白背景段。</li>
+<li><b>X2</b> 新人物第一次开口带名字 + 身份；人物关系靠称呼听出来。</li>
+</ol>
+<h4>谁在说话（S）</h4>
+<ol>
+<li><b>S1</b> 同场开口 ≤3 人；三人场每 3 句里至少 1 句带称呼或名字。</li>
+<li><b>S2</b> 每个角色保持人设里写的一种句式或口头习惯，整集不变。</li>
+<li><b>S3</b> 新人物先有入场声（脚步、敲门、被叫名字），再开口。</li>
+</ol>
+<h4>音效（F）</h4>
+<ol>
+<li><b>F1</b> 每集 6–10 个 {音效}，至少一半是带信息的：听到就知道发生了什么或局面变了。</li>
+<li><b>F2</b> 每场至少 1 个带信息的音效；听不出是什么的声音，下一句必须有台词或反应点明。</li>
+<li><b>F3</b> 带 {音效} 的那句不再用旁白描述同一个声音。</li>
+<li><b>F4</b> 关键音效后的下一句是角色对它的反应。</li>
+</ol>
+</div>
+<div class="pane" id="p-en">
+<h4>Narrator (N)</h4>
+<ol>
+<li><b>N1</b> Narration is at most 30% of the episode's words; never more than 2 narrator lines in a row before a voice or a sound.</li>
+<li><b>N2</b> The narrator does only three jobs: place the scene (where, who's here — one line), an action that can be neither seen nor heard, and the bridge for a scene change or time jump.</li>
+<li><b>N3</b> No summing up feelings and no describing delivery the actor can perform ("his voice is flat", "he smiles") — use a performance tag instead.</li>
+<li><b>N4</b> Narrator lines under 15 words; at most 1 simile per episode.</li>
+<li><b>N5</b> "You" in narration covers only your body and senses ("You take the pen") — never "you think / you feel / you know / you realize".</li>
+</ol>
+<h4>Your words and actions (H)</h4>
+<ol>
+<li><b>H1</b> The narrator never reports what you say (no "you say / you ask: ..."). The character in the scene picks it up: echoes the key word as a question, answers it directly, or calls it out.</li>
+<li><b>H2</b> An echo is a 1–4-word key phrase, never your whole line.</li>
+<li><b>H3</b> Your actions land through the other person's reaction or a sound; narrate one only if nobody could see or hear it.</li>
+<li><b>H4</b> At least 2 beats per episode where a character asks, a "..." leaves room, and they answer your silence or your move.</li>
+</ol>
+<h4>Inner life (I)</h4>
+<ol>
+<li><b>I1</b> Externalize your feelings in this order: someone calls it out or asks → your body reacts as a sound and someone notices → only then one narrator line (only when you're alone).</li>
+<li><b>I2</b> A character's own feelings live in subtext: saying the opposite, breaking off with "—", a "..." pause. No narration explaining "he's actually worried".</li>
+<li><b>I3</b> Say each feeling once: if the line and its tag perform it, the narrator doesn't repeat it.</li>
+</ol>
+<h4>Place and information (E / X)</h4>
+<ol>
+<li><b>E1</b> Every scene opens on sound (AMB + one recognizable sound event) before the first line; no descriptive scene-setting sentences.</li>
+<li><b>E2</b> Place and time come out of dialogue (forms of address, orders, complaints), not narration.</li>
+<li><b>E3</b> Scene change = new ambience + one bridge (a line of dialogue, or narration under 10 words); time jumps live in a spoken time word.</li>
+<li><b>X1</b> Backstory leaks out only under pressure (a threat, a bargain, an exposure). No "as you know" lines, no narrated backstory paragraphs.</li>
+<li><b>X2</b> A new character's first line carries name + role; relationships are heard in how people address each other.</li>
+</ol>
+<h4>Who's speaking (S)</h4>
+<ol>
+<li><b>S1</b> At most 3 speakers per scene; in a three-hander, at least 1 line in every 3 carries a name or form of address.</li>
+<li><b>S2</b> Each character keeps the speech pattern or verbal habit in their brief, all episode.</li>
+<li><b>S3</b> A new character is heard arriving (footsteps, a knock, someone says their name) before they speak.</li>
+</ol>
+<h4>Sound (F)</h4>
+<ol>
+<li><b>F1</b> 6–10 {sfx} per episode, at least half of them informative: hearing it tells you what happened or that things changed.</li>
+<li><b>F2</b> At least 1 informative sound per scene; a sound that can't identify itself is named by the next line or a reaction.</li>
+<li><b>F3</b> A line carrying {sfx} doesn't also narrate that sound.</li>
+<li><b>F4</b> The line after a key sound is a character reacting to it.</li>
+</ol>
+</div>
+
+<h2 id="c5">和现行规则的冲突清单</h2>
+<table>
+<tr><th style="width:17%">位置</th><th style="width:28%">现行写法</th><th style="width:10%" class="c">冲突</th><th>建议替换</th></tr>
+<tr><td><code>story/prompts.py</code> RULES 第 2 条（中英）</td><td>旁白第二人称、现在时；“写声音、气味、触感、距离”</td><td class="c"><span class="bad">直接冲突</span></td><td>改为 N2 + N5：旁白只做落位 / 动作桥 / 换场桥；声音交给 {音效}；气味触感一集 ≤2 句</td></tr>
+<tr><td><code>story/prompts.py</code> RULES 第 3 条</td><td>“女主不配音：她说的话由旁白转述，最多偶尔一句很短的引语”</td><td class="c"><span class="bad">直接冲突</span></td><td>换成 H1–H4（主角不配音的那半句保留）</td></tr>
+<tr><td><code>story/prompts.py</code> RULES 一集 25–35 句</td><td>“旁白和台词交替”</td><td class="c"><span class="bad">直接冲突</span></td><td>改为“以台词为主；旁白按 N1”</td></tr>
+<tr><td><code>story/prompts.py</code> FREE_RULE（她自由回答时）</td><td>她的话“只由旁白转述……角色也不把她的话整句复述”</td><td class="c"><span class="mid">部分冲突</span></td><td>改为“由在场角色接住：复述关键词 / 反问 / 直接回应；不整句复述；不写成角色自己的台词”。“她的动作不让角色替她做、按她的顺序”保留</td></tr>
+<tr><td><code>story/prompts.py</code> 开头两句快模型</td><td>第二行固定是旁白，写角色动作（≤20 字）</td><td class="c"><span class="mid">部分冲突</span></td><td>第二行改为“同一角色的第二句，或带 {音效} 的一个动作”；她做了几件事时第一行写她动作的规则保留，改成 ≤12 字</td></tr>
+<tr><td><code>story/orient.py</code> 说人话一节</td><td>“旁白不超过整集句数的一半，连着最多 2 句”</td><td class="c"><span class="bad">上限冲突</span></td><td>统一成 N1（字数 30%）；“连着最多 2 句”保留。检查函数现在按句数算旁白占比，应加按字数算</td></tr>
+<tr><td><code>config/voice_acting.json</code> rules</td><td>“旁白……一句不超过 20 字，不超过全集三分之一”</td><td class="c"><span class="mid">口径不一</span></td><td>和 orient 的“一半”互相矛盾，统一成 N1 / N4。这份配置由表演工具的 spec 生成，改 spec 再生成，不手改</td></tr>
+<tr><td><code>config/voice_acting.json</code> rules</td><td>“她说完话，角色接她的第一句先有反应；引用她的原话用「」”</td><td class="c"><span class="ok">一致</span></td><td>保留，正好是 H1 的落地方式；补一句“引用只取关键词”（H2）</td></tr>
+<tr><td><code>config/voice_acting.json</code> rules</td><td>“旁白不加语气标签（最多 [low] [tense]）”</td><td class="c"><span class="ok">一致</span></td><td>保留；配合 N3 把语气写进角色标签</td></tr>
+<tr><td><code>story/sound.py</code> prompt_note</td><td>句末 {音效} “每集 3–5 个……只提到东西、没有声音发生的不加”</td><td class="c"><span class="mid">数量偏少</span></td><td>改为 F1–F4（6–10 个、至少一半带信息、每场 ≥1、有音效不再描述）。引擎里每集点状音效上限 5 个要一起放宽到 10</td></tr>
+<tr><td>第 1 集开场规则第 9 条</td><td>“声音先于解释：音效 → 角色反应 → 旁白最后补一句你的感受”</td><td class="c"><span class="mid">部分冲突</span></td><td>前两步保留；“旁白补感受”改为“对方点破你的反应”，旁白补感受只在你独处时</td></tr>
+<tr><td>第 1 集开场规则第 3 条</td><td>旁白一句 ≤20 字，连着最多两句</td><td class="c"><span class="ok">一致</span></td><td>保留；加上 N1 字数上限，第 1 集同样适用</td></tr>
+</table>
+
+<h2 id="c6">B · 内容质量评分表（8 维，每维 1–5 分）</h2>
+<p class="sub">“自动”一列是能用脚本或模型自动打的部分；带 * 的维度建议模型打分 + 人工抽查。</p>
+<table>
+<tr><th style="width:13%">维度</th><th class="c">1 分</th><th class="c">3 分</th><th class="c">5 分</th><th style="width:22%">自动怎么算</th></tr>
+<tr><td><b>旁白占比</b></td><td>字数 &gt;55%</td><td>36–45%</td><td>≤25%</td><td>按字数（去标点和标签）；26–35% 4 分，46–55% 2 分</td></tr>
+<tr><td><b>你的话怎么出现</b></td><td>多处“你说 / 你问：……”由旁白转述</td><td>转述 1 处，其余由对方接住</td><td>0 处转述；全部由复述关键词、反问、回答带出</td><td>正则数旁白里的“你说 / 你问 / 你回答 / 说出了口”</td></tr>
+<tr><td><b>内心戏外化</b> *</td><td>心理活动几乎都由旁白念</td><td>一半外化（点破 / 音效 / 潜台词）</td><td>旁白念心理 ≤1 句，其余都由点破、声音、潜台词完成</td><td>正则数旁白里的“你想 / 觉得 / 知道 / 心跳”，模型判外化句</td></tr>
+<tr><td><b>对白辨识度</b> *</td><td>同场 &gt;3 人、没有称呼、口吻一样</td><td>人数达标，偶尔要靠上下文猜</td><td>每个人一开口就听得出是谁：称呼、句式、入场声都到位</td><td>数同场说话人；数三人场称呼密度</td></tr>
+<tr><td><b>声音信息量</b> *</td><td>音效 ≤2 个，或只有氛围声；声音全靠旁白描述</td><td>4–5 个，带信息的 1–2 个</td><td>6–10 个，至少一半带信息，每场 ≥1，没有“音效 + 旁白描述同一声音”</td><td>数 {音效}；模型判是否带信息；查同句重复描述</td></tr>
+<tr><td><b>信息节奏</b> *</td><td>旁白成段念背景；一分钟冒出 4 个以上新名字</td><td>背景大多在对话里，偶尔整段说明</td><td>背景都在冲突里漏出来；新名字和专有名词在上限内并有交代</td><td>数新名字 / 专有名词；模型判说明段</td></tr>
+<tr><td><b>回应感 / 代入</b> *</td><td>角色很少对你说话，你像在听别人的故事</td><td>常对你说话，但不等你、不接你</td><td>对你说话、等你（留白 ≥2）、接住你，集尾停在逼你回应的一招上</td><td>数对“你”说的台词、留白点；集尾类型沿用守悬念检查</td></tr>
+<tr><td><b>旁白质量</b></td><td>旁白多数超长、有比喻和套话、重复表演</td><td>大多 ≤20 字，偶尔比喻或替表演解释</td><td>全部 ≤20 字，0–1 个比喻，只写动作和声音</td><td>沿用听众定向检查（比喻、套话），加超长句计数</td></tr>
+</table>
+<p class="note">总分 = 8 维相加（8–40）。建议线：<b>≥32 可上线</b>，24–31 要返修，&lt;24 重写。前两维（旁白占比、你的话）可以完全脚本化，适合每集生成后当硬检查；其余维度用每集一次的快模型判定（和现有守悬念检查同一个位置），抽 10% 人工复核。</p>
+
+<h2 id="c7">示例打分：契约婚姻恋爱剧 · 中文第 1 集（线上成品）</h2>
+<p><span class="score">23 / 40</span>　均分 2.9 · <span class="bad">要返修</span>（打分人：本机人工逐句读 + 正则统计，没调用付费模型）</p>
+<table>
+<tr><th style="width:16%">维度</th><th class="c" style="width:10%">分</th><th>依据</th></tr>
+<tr><td>旁白占比</td><td class="c"><span class="bar" style="width:24px"></span>2</td><td>句数 39%，<b>字数 57%</b>、时长 58%</td></tr>
+<tr><td>你的话怎么出现</td><td class="c"><span class="bar" style="width:24px"></span>2</td><td>全集你开口 2 次（“我愿意”和“凭什么这么肯定”），<b>两次都是旁白转述</b></td></tr>
+<tr><td>内心戏外化</td><td class="c"><span class="bar" style="width:36px"></span>3</td><td>好的：男主点破“你抖了一下”“松的……你不是她”；差的：心跳、练了三天签名、当年砸断手指、能修好那根管子，都由旁白念</td></tr>
+<tr><td>对白辨识度</td><td class="c"><span class="bar" style="width:48px"></span>4</td><td>同场只有男主和管家两人开口，管家的“夫人 / 老爷”和男主的短命令句一听就分得开</td></tr>
+<tr><td>声音信息量</td><td class="c"><span class="bar" style="width:36px"></span>3</td><td><b>点子都是好声音</b>（裂了的收桥钟、哑掉的低音、松了的戒指），但都由旁白描述出来，而不是让人先听到</td></tr>
+<tr><td>信息节奏</td><td class="c"><span class="bar" style="width:36px"></span>3</td><td>第 6–7 句旁白连念两句背景（姐姐逃婚、父亲欠债）；前两分钟出现 4 个新人名（另有一个货币名）</td></tr>
+<tr><td>回应感 / 代入</td><td class="c"><span class="bar" style="width:48px"></span>4</td><td>男主大量直接对你说话，集尾停在“告诉我你的真名”这一招上；但全集没有一处留白等你</td></tr>
+<tr><td>旁白质量</td><td class="c"><span class="bar" style="width:24px"></span>2</td><td><b>22 句旁白里 21 句超过 20 字</b>，4 处比喻（像一块石头、像捧着宝贝、像墓碑、像验伪造签名）</td></tr>
+</table>
+<p class="note">同样的统计跑了中文 25 部第 1 集：旁白字数最低的一部 27%、一部 32%（后者 0 句超长），可以作内部正面样本；最高的一部 84%。改法见上面“对照示例”。</p>
+
+<h2 id="c8">C · 日系乙女 / 乙女游戏有声念白：能借什么、多难</h2>
+<table>
+<tr><th style="width:24%">可借鉴的点</th><th>做法</th><th class="c" style="width:12%">迁移难度</th></tr>
+<tr><td><b>听众就是对手戏的另一半</b></td><td>シチュエーション類作品基本只有一位声优，整段都对“你”说；录音时把人头麦当作“你”放在中心，近、远、左、右都是有意的</td><td class="c"><span class="mid">中</span>：我们是多人剧，可以在两人场借用；双耳收音要后期做</td></tr>
+<tr><td><b>台词里藏着你的回答</b></td><td>停一拍后的“……嗯？你说什么？”“这么看着我做什么”，用他的反应让你“说过话”</td><td class="c"><span class="ok">低</span>：就是 H1–H4，提示词能直接做</td></tr>
+<tr><td><b>轻描淡写见伤痕、说到顶点就收</b></td><td>乙游编剧的做法：男主越轻描淡写越见过往；情绪推到最高点“戛然而止”，留想象</td><td class="c"><span class="ok">低</span>：写进集尾和人设</td></tr>
+<tr><td><b>主控不要太有个性</b></td><td>女主个性太强会把玩家推成旁观者；男主也不能变成只会讨好的工具人</td><td class="c"><span class="ok">低</span>：和我们“不替她说身份、不替她做决定”一致</td></tr>
+<tr><td><b>贴耳细节表演</b></td><td>气声、吞咽、衣料、呼吸贴近，长时间安静的陪伴段落</td><td class="c"><span class="bad">高</span>：要配音模型稳定出微表演和近讲声场；实时生成里长段陪伴会拖慢剧情节奏，适合放在 ASMR 那条线</td></tr>
+<tr><td><b>高价档的念白长度与密度</b></td><td>一条 10–30 分钟、几乎全是一个人的台词</td><td class="c"><span class="bad">高</span>：和连载剧的 2.5–4 分钟推进节奏不同，不建议并入主剧</td></tr>
+</table>
+
+<h2 id="c9">下一步建议</h2>
+<ol>
+<li><b>先做小范围对照</b>（同事反馈也建议）：同一部恋爱剧、同一组她的选择，生成 3 版各 5 集——现行规则 / 规则草案（旁白 ≤30%）/ 对白驱动（旁白 ≤15%）。用本页评分表打分，再加盲听问“像广播剧还是像有声书”“想不想接着听”。</li>
+<li><b>先统一口径再改词：</b>把旁白上限统一成“字数 30%”，检查函数改按字数算，这一步不改剧情写法，风险最低。</li>
+<li><b>音效数上调要和混音一起看：</b>编剧写到 6–10 个之前，先确认声音库里带信息的音效够用（钟、锁、戒指、纸、手机提示等），不够的先补。</li>
+<li>第 1 集重写成本另算（涉及重配），建议先从旁白最重的几部开始。</li>
+</ol>
+<p class="sub">资料说明：引用均为转述，单处原文 ≤15 字；具体作品名、链接和原始来源记录在本地，不在本页公开。</p>
+</main>
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){
+document.querySelectorAll('.tabs button').forEach(function(x){x.classList.toggle('on',x===b)});
+document.querySelectorAll('.pane').forEach(function(p){p.classList.toggle('on',p.id==='p-'+b.dataset.p)});
+}});
+</script>
+</body>
+</html>
